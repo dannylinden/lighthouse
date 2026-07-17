@@ -618,7 +618,7 @@
     "message": "Âćĉéŝśîb́îĺît́ŷ t́r̂éê íŝ ẃêĺl̂-f́ôŕm̂éd̂"
   },
   "core/audits/agentic/llms-txt.js | description": {
-    "message": "Îf́ ŷóûŕ l̂ĺm̂ś.t̂x́t̂ f́îĺê d́ôéŝ ńôt́ f̂ól̂ĺôẃ r̂éĉóm̂ḿêńd̂át̂íôńŝ, ĺâŕĝé l̂án̂ǵûáĝé m̂ód̂él̂ś m̂áŷ ńôt́ b̂é âb́l̂é t̂ó ûńd̂ér̂śt̂án̂d́ ĥóŵ ýôú ŵán̂t́ ŷóûŕ ŵéb̂śît́ê t́ô b́ê ćr̂áŵĺêd́ ôŕ ûśêd́ f̂ór̂ t́r̂áîńîńĝ. T́ĥé [l̂ĺm̂ś.t̂x́t̂](https://llmstxt.org/) f́îĺê śĥóûĺd̂ b́ê á M̂ár̂ḱd̂óŵń f̂íl̂é ĉón̂t́âín̂ín̂ǵ ât́ l̂éâśt̂ ón̂é Ĥ1 h́êád̂ér̂. [Ĺêár̂ń m̂ór̂é âb́ôút̂ t́ĥé l̂ĺm̂ś.t̂x́t̂ áûd́ît́](https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt)."
+    "message": "Îf́ ŷóûŕ l̂ĺm̂ś.t̂x́t̂ f́îĺê d́ôéŝ ńôt́ f̂ól̂ĺôẃ r̂éĉóm̂ḿêńd̂át̂íôńŝ, ĺâŕĝé l̂án̂ǵûáĝé m̂ód̂él̂ś m̂áŷ ńôt́ b̂é âb́l̂é t̂ó ûńd̂ér̂śt̂án̂d́ ĥóŵ ýôú ŵán̂t́ ŷóûŕ ŵéb̂śît́ê t́ô b́ê ćr̂áŵĺêd́ ôŕ ûśêd́ f̂ór̂ t́r̂áîńîńĝ. T́ĥé [l̂ĺm̂ś.t̂x́t̂](https://llmstxt.org/) f́îĺê śĥóûĺd̂ b́ê á M̂ár̂ḱd̂óŵń f̂íl̂é ŝt́âŕt̂ín̂ǵ ŵít̂h́ â śîńĝĺê H́1 ĥéâd́êŕ. [L̂éâŕn̂ ḿôŕê áb̂óût́ t̂h́ê ĺl̂ḿŝ.t́x̂t́ âúd̂ít̂](https://developer.chrome.com/docs/lighthouse/agentic-browsing/llms-txt)."
   },
   "core/audits/agentic/llms-txt.js | displayValueHttpBadCode": {
     "message": "F̂áîĺêd́ ŵít̂h́ ĤT́T̂Ṕ ŝt́ât́ûś {statusCode}"
@@ -632,11 +632,23 @@
   "core/audits/agentic/llms-txt.js | failureTitle": {
     "message": "l̂ĺm̂ś.t̂x́t̂ d́ôéŝ ńôt́ f̂ól̂ĺôẃ r̂éĉóm̂ḿêńd̂át̂íôńŝ"
   },
+  "core/audits/agentic/llms-txt.js | invalidHeadingLevels": {
+    "message": "F̂íl̂é ĉón̂t́âín̂ś ĥéâd́êŕ l̂év̂él̂ś ôt́ĥér̂ t́ĥán̂ H́1 âńd̂ H́2 (ê.ǵ., \"### Ŝúb̂śêćt̂íôń\")."
+  },
+  "core/audits/agentic/llms-txt.js | misplacedBlockquote": {
+    "message": "T̂h́ê b́l̂óĉḱq̂úôt́ê śûḿm̂ár̂ý m̂úŝt́ b̂é p̂ĺâćêd́ d̂ír̂éĉt́l̂ý âf́t̂ér̂ t́ĥé Ĥ1 h́êád̂ér̂."
+  },
+  "core/audits/agentic/llms-txt.js | misplacedH1": {
+    "message": "T̂h́ê H́1 ĥéâd́êŕ m̂úŝt́ b̂é t̂h́ê f́îŕŝt́ êĺêḿêńt̂ ín̂ t́ĥé f̂íl̂é."
+  },
   "core/audits/agentic/llms-txt.js | missingH1": {
     "message": "F̂íl̂é îś m̂íŝśîńĝ á r̂éq̂úîŕêd́ Ĥ1 h́êád̂ér̂ (é.ĝ., \"# T́ît́l̂é\")."
   },
   "core/audits/agentic/llms-txt.js | missingLinks": {
     "message": "F̂íl̂é d̂óêś n̂ót̂ áp̂ṕêár̂ t́ô ćôńt̂áîń âńŷ ĺîńk̂ś."
+  },
+  "core/audits/agentic/llms-txt.js | multipleH1": {
+    "message": "F̂íl̂é ĉón̂t́âín̂ś m̂úl̂t́îṕl̂é Ĥ1 h́êád̂ér̂ś, b̂út̂ ón̂ĺŷ á ŝín̂ǵl̂é Ĥ1 h́êád̂ér̂ íŝ ál̂ĺôẃêd́."
   },
   "core/audits/agentic/llms-txt.js | title": {
     "message": "l̂ĺm̂ś.t̂x́t̂ f́ôĺl̂óŵś r̂éĉóm̂ḿêńd̂át̂íôńŝ"
